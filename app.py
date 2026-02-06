@@ -1,5 +1,5 @@
 def greet(name):
-    print("LOG: greet() called")
+    print(f"[INFO] Greeting {name}")
     return f"Hello, {name}!"
 
 
